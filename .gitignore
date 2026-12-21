@@ -1,0 +1,22 @@
+# Time-stamp: <2026-12-21 13:57:39 krylon>
+*~
+*#
+.*
+*_string.go
+*_gen.go
+*ffjson.go
+*templates.go
+build
+build_templates
+*.log
+*TAGS*
+pepper
+bak.*
+*.bak
+zettelkasten
+vm
+ticker
+recovery
+buddhabrot
+*.png
+chronologic
